@@ -1,0 +1,63 @@
+{
+  "sections": [
+    {
+      "title": "Medical",
+      "note": "Emergency health contacts (replace with RUET/Rajshahi data).",
+      "items": [
+        {
+          "name": "Nearest Hospital (Demo)",
+          "phone": "+8801XXXXXXXXX",
+          "location": "Rajshahi",
+          "type": "hospital",
+          "note": "Add exact name/address."
+        }
+      ]
+    },
+    {
+      "title": "Fire Service",
+      "note": "Fire emergency contacts.",
+      "items": [
+        {
+          "name": "Fire Service (Demo)",
+          "phone": "999 / 16163",
+          "location": "Bangladesh",
+          "type": "fire",
+          "note": "Use local RUET/Rajshahi station numbers."
+        }
+      ]
+    },
+    {
+      "title": "Police",
+      "note": "Emergency police contacts.",
+      "items": [
+        {
+          "name": "Police (Demo)",
+          "phone": "999",
+          "location": "Bangladesh",
+          "type": "police",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "title": "RUET / Department",
+      "note": "Department and faculty emergency list (demo).",
+      "items": [
+        {
+          "name": "ECE Department Office (Demo)",
+          "phone": "+8801XXXXXXXXX",
+          "location": "RUET Campus",
+          "type": "office",
+          "note": "Add official office number."
+        },
+        {
+          "name": "Student Rep (Demo)",
+          "phone": "+8801XXXXXXXXX",
+          "location": "Batch reps",
+          "type": "student-rep",
+          "note": "Add batch-wise reps."
+        }
+      ]
+    }
+  ]
+}

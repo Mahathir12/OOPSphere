@@ -1,0 +1,43 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function signedIn() { return request.auth != null; }
+    function isAdmin() { return signedIn() && get(/databases/$(database)/documents/profiles/$(request.auth.uid)).data.role == "admin"; }
+    function isTeacher() { return signedIn() && (get(/databases/$(database)/documents/profiles/$(request.auth.uid)).data.role in ["teacher","admin"]); }
+
+    // Profiles
+    match /profiles/{uid} {
+      allow read: if signedIn() && (uid == request.auth.uid || isAdmin());
+      allow create: if signedIn() && uid == request.auth.uid;
+      allow update: if signedIn() && (uid == request.auth.uid || isAdmin());
+
+      // Inbox (announcements delivered per user)
+      match /inbox/{msgId} {
+        allow read: if signedIn() && uid == request.auth.uid;
+        allow create: if isTeacher() || isAdmin(); // fan-out delivery
+        allow update: if signedIn() && uid == request.auth.uid; // mark read/unread
+        allow delete: if isAdmin();
+      }
+    }
+
+    // Announcements master collection
+    match /announcements/{id} {
+      allow read: if signedIn();
+      allow create: if isTeacher() || isAdmin();
+      allow update, delete: if isAdmin();
+    }
+
+    // Chat rooms and messages
+    match /chatRooms/{roomId} {
+      allow read: if signedIn();
+      allow create, update, delete: if isAdmin();
+
+      match /messages/{msgId} {
+        allow read: if signedIn();
+        allow create: if signedIn();
+        allow update, delete: if isAdmin();
+      }
+    }
+  }
+}

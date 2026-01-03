@@ -1,0 +1,644 @@
+{
+  "meta": {
+    "source": "RUET ECE syllabus (Sept 2023 edition)",
+    "generated": "2026-01-03"
+  },
+  "semesters": {
+    "1": [
+      {
+        "code": "ECE1100",
+        "title": "Introduction to Computer System",
+        "credit": 0.75
+      },
+      {
+        "code": "ECE1101",
+        "title": "Circuits & Systems-I",
+        "credit": 3.0
+      },
+      {
+        "code": "ECE1102",
+        "title": "Circuits & Systems-I Sessional",
+        "credit": 1.5
+      },
+      {
+        "code": "ECE1103",
+        "title": "Computer Programming",
+        "credit": 3.0
+      },
+      {
+        "code": "ECE1104",
+        "title": "Computer Programming Sessional",
+        "credit": 1.5
+      },
+      {
+        "code": "HUM1117",
+        "title": "Technical English",
+        "credit": 3.0
+      },
+      {
+        "code": "MATH1117",
+        "title": "Calculus & Ordinary Differential Equation",
+        "credit": 3.0
+      },
+      {
+        "code": "PHY1117",
+        "title": "Optics and Modern Physics",
+        "credit": 3.0
+      },
+      {
+        "code": "HUM1118",
+        "title": "Technical English Sessional",
+        "credit": 0.75
+      },
+      {
+        "code": "PHY1118",
+        "title": "Optics and Modern Physics Sessional",
+        "credit": 0.75
+      }
+    ],
+    "2": [
+      {
+        "code": "ECE1200",
+        "title": "Engineering Ethics",
+        "credit": 0.75
+      },
+      {
+        "code": "ECE1201",
+        "title": "Circuits & Systems-II",
+        "credit": 3.0
+      },
+      {
+        "code": "ECE1202",
+        "title": "Circuits & Systems-II Sessional",
+        "credit": 0.75
+      },
+      {
+        "code": "ECE1203",
+        "title": "Object Oriented Programming",
+        "credit": 3.0
+      },
+      {
+        "code": "ECE1204",
+        "title": "Object Oriented Programming Sessional",
+        "credit": 1.5
+      },
+      {
+        "code": "ECE1205",
+        "title": "Analog Electronic Circuits-I",
+        "credit": 3.0
+      },
+      {
+        "code": "ECE1206",
+        "title": "Analog Electronic Circuits-I Sessional",
+        "credit": 0.75
+      },
+      {
+        "code": "HUM1217",
+        "title": "Government, Sociology, Environment",
+        "credit": 3.0
+      },
+      {
+        "code": "MATH1217",
+        "title": "Transform Methods, Statistics & Complex",
+        "credit": 3.0
+      }
+    ],
+    "3": [
+      {
+        "code": "ECE2100",
+        "title": "Software Development Project-I",
+        "credit": 0.75
+      },
+      {
+        "code": "ECE2103",
+        "title": "Data Structure & Algorithms",
+        "credit": 3.0
+      },
+      {
+        "code": "ECE2104",
+        "title": "Data Structure & Algorithms Sessional",
+        "credit": 1.5
+      },
+      {
+        "code": "ECE2105",
+        "title": "Analog Electronic Circuits-II",
+        "credit": 3.0
+      },
+      {
+        "code": "ECE2106",
+        "title": "Analog Electronic Circuits-II Sessional",
+        "credit": 0.75
+      },
+      {
+        "code": "ECE2111",
+        "title": "Digital Techniques",
+        "credit": 3.0
+      },
+      {
+        "code": "ECE2112",
+        "title": "Digital Techniques Sessional",
+        "credit": 0.75
+      },
+      {
+        "code": "CHEM2117",
+        "title": "Inorganic and Physical Chemistry",
+        "credit": 3.0
+      },
+      {
+        "code": "MATH2117",
+        "title": "Vector Analysis & Linear Algebra",
+        "credit": 3.0
+      },
+      {
+        "code": "CHEM2118",
+        "title": "Inorganic and Physical Chemistry Sessional",
+        "credit": 0.75
+      }
+    ],
+    "4": [
+      {
+        "code": "ECE2200",
+        "title": "Electronic Shop Practice",
+        "credit": 1.5
+      },
+      {
+        "code": "ECE2207",
+        "title": "Electrical Machine-I",
+        "credit": 3.0
+      },
+      {
+        "code": "ECE2208",
+        "title": "Electrical Machine-I Sessional",
+        "credit": 0.75
+      },
+      {
+        "code": "ECE2213",
+        "title": "Numerical Methods & Discrete Mathematics",
+        "credit": 3.0
+      },
+      {
+        "code": "ECE2214",
+        "title": "Numerical Methods & Discrete Mathematics",
+        "credit": 1.5
+      },
+      {
+        "code": "ECE2215",
+        "title": "Data Base Systems",
+        "credit": 3.0
+      },
+      {
+        "code": "ECE2216",
+        "title": "Data Base Systems Sessional",
+        "credit": 1.5
+      },
+      {
+        "code": "HUM2217",
+        "title": "Legal Issues, Industrial & Operational",
+        "credit": 3.0
+      },
+      {
+        "code": "MATH2217",
+        "title": "Co-ordinate Geometry and Partial",
+        "credit": 3.0
+      }
+    ],
+    "5": [
+      {
+        "code": "CE3100",
+        "title": "Civil Engineering Drawing",
+        "credit": 0.75
+      },
+      {
+        "code": "ECE3100",
+        "title": "Software Development Project-II",
+        "credit": 0.75
+      },
+      {
+        "code": "ECE3107",
+        "title": "Electrical Machine-II",
+        "credit": 3.0
+      },
+      {
+        "code": "ECE3108",
+        "title": "Electrical Machine-II Sessional",
+        "credit": 0.75
+      },
+      {
+        "code": "ECE3111",
+        "title": "Microprocessor, Assembly Language &",
+        "credit": 3.0
+      },
+      {
+        "code": "ECE3112",
+        "title": "Microprocessor, Assembly Language &",
+        "credit": 1.5
+      },
+      {
+        "code": "ECE3117",
+        "title": "Software Engineering & Information System",
+        "credit": 3.0
+      },
+      {
+        "code": "ECE3118",
+        "title": "Software Engineering & Information",
+        "credit": 0.75
+      },
+      {
+        "code": "ECE3119",
+        "title": "Computer Architecture and Design",
+        "credit": 3.0
+      },
+      {
+        "code": "ECE3121",
+        "title": "Electromagnetic Fields & Waves",
+        "credit": 3.0
+      }
+    ],
+    "6": [
+      {
+        "code": "ECE3200",
+        "title": "Electrical Services Design",
+        "credit": 1.5
+      },
+      {
+        "code": "ECE3205",
+        "title": "Industrial Electronics",
+        "credit": 3.0
+      },
+      {
+        "code": "ECE3206",
+        "title": "Industrial Electronics Sessional",
+        "credit": 0.75
+      },
+      {
+        "code": "ECE3207",
+        "title": "Communication Engineering",
+        "credit": 3.0
+      },
+      {
+        "code": "ECE3208",
+        "title": "Communication Engineering Sessional",
+        "credit": 0.75
+      },
+      {
+        "code": "HUM3217",
+        "title": "Economics & Accountancy",
+        "credit": 3.0
+      },
+      {
+        "code": "ME3219",
+        "title": "Basic Mechanical Engineering",
+        "credit": 3.0
+      },
+      {
+        "code": "ME3220",
+        "title": "Basic Mechanical Engineering Sessional",
+        "credit": 0.75
+      },
+      {
+        "code": "ECE3221",
+        "title": "Operating System",
+        "credit": 3.0
+      },
+      {
+        "code": "ECE3222",
+        "title": "Operating System Sessional",
+        "credit": 0.75
+      }
+    ],
+    "7": [
+      {
+        "code": "ECE4100",
+        "title": "Industrial Training",
+        "credit": 0.75
+      },
+      {
+        "code": "ECE4109",
+        "title": "Power System",
+        "credit": 3.0
+      },
+      {
+        "code": "ECE4111",
+        "title": "Digital Communication",
+        "credit": 3.0
+      },
+      {
+        "code": "ECE4112",
+        "title": "Digital Communication Sessional",
+        "credit": 0.75
+      },
+      {
+        "code": "ECE4115",
+        "title": "Antennas & Propagation",
+        "credit": 3.0
+      },
+      {
+        "code": "ECE4116",
+        "title": "Antennas & Propagation Sessional",
+        "credit": 0.75
+      },
+      {
+        "code": "ECE4117",
+        "title": "Radar and Satellite Communication",
+        "credit": 3.0
+      },
+      {
+        "code": "MTE4117",
+        "title": "Control System and Robotics",
+        "credit": 3.0
+      },
+      {
+        "code": "ECE4118",
+        "title": "Radar and Satellite Communication Sessional",
+        "credit": 0.75
+      },
+      {
+        "code": "MTE4118",
+        "title": "Control System and Robotics Sessional",
+        "credit": 0.75
+      },
+      {
+        "code": "ECE4122",
+        "title": "Seminar",
+        "credit": 0.75
+      },
+      {
+        "code": "ECE4123",
+        "title": "Digital Signal Processing",
+        "credit": 3.0
+      },
+      {
+        "code": "ECE4124",
+        "title": "Digital Signal Processing Sessional",
+        "credit": 0.75
+      },
+      {
+        "code": "ECE4125",
+        "title": "Radio & TV Engineering",
+        "credit": 3.0
+      },
+      {
+        "code": "ECE4126",
+        "title": "Radio & TV Engineering Sessional",
+        "credit": 0.75
+      },
+      {
+        "code": "ECE4127",
+        "title": "VLSI Design",
+        "credit": 3.0
+      },
+      {
+        "code": "ECE4128",
+        "title": "VLSI Design Sessional",
+        "credit": 0.75
+      },
+      {
+        "code": "ECE4129",
+        "title": "Network Planning",
+        "credit": 3.0
+      },
+      {
+        "code": "ECE4130",
+        "title": "Network Planning Sessional",
+        "credit": 0.75
+      },
+      {
+        "code": "ECE4131",
+        "title": "Wireless Network",
+        "credit": 3.0
+      },
+      {
+        "code": "ECE4132",
+        "title": "Wireless Network Sessional",
+        "credit": 0.75
+      },
+      {
+        "code": "ECE4133",
+        "title": "Artificial Intelligence",
+        "credit": 3.0
+      },
+      {
+        "code": "ECE4134",
+        "title": "Artificial Intelligence Sessional",
+        "credit": 0.75
+      },
+      {
+        "code": "ECE4135",
+        "title": "Human Computer Interaction",
+        "credit": 3.0
+      },
+      {
+        "code": "ECE4136",
+        "title": "Human Computer Interaction Sessional",
+        "credit": 0.75
+      },
+      {
+        "code": "ECE4141",
+        "title": "Fiber Optic Communication",
+        "credit": 3.0
+      },
+      {
+        "code": "ECE4142",
+        "title": "Fiber Optic Communication Sessional",
+        "credit": 0.75
+      },
+      {
+        "code": "ECE4144",
+        "title": "Biomedical Engineering Sessional",
+        "credit": 0.75
+      }
+    ],
+    "8": [
+      {
+        "code": "ECE4209",
+        "title": "Power Station, Switchgear & Protection",
+        "credit": 3.0
+      },
+      {
+        "code": "ECE4211",
+        "title": "Computer Networks",
+        "credit": 3.0
+      },
+      {
+        "code": "ECE4212",
+        "title": "Computer Networks Sessional",
+        "credit": 0.75
+      },
+      {
+        "code": "ECE4221",
+        "title": "Unix Programming",
+        "credit": 3.0
+      },
+      {
+        "code": "ECE4222",
+        "title": "Unix Programming Sessional",
+        "credit": 0.75
+      },
+      {
+        "code": "ECE4223",
+        "title": "Digital Image Processing",
+        "credit": 3.0
+      },
+      {
+        "code": "ECE4224",
+        "title": "Digital Image Processing Sessional",
+        "credit": 0.75
+      },
+      {
+        "code": "ECE4227",
+        "title": "Network Security",
+        "credit": 3.0
+      },
+      {
+        "code": "ECE4228",
+        "title": "Network Security Sessional",
+        "credit": 0.75
+      },
+      {
+        "code": "ECE4237",
+        "title": "Parallel and Distributed Processing",
+        "credit": 3.0
+      },
+      {
+        "code": "ECE4238",
+        "title": "Parallel and Distributed Processing Sessional",
+        "credit": 0.75
+      },
+      {
+        "code": "ECE4239",
+        "title": "Computer Graphics and Animations",
+        "credit": 3.0
+      },
+      {
+        "code": "ECE4240",
+        "title": "Computer Graphics and Animations",
+        "credit": 0.75
+      },
+      {
+        "code": "ECE4241",
+        "title": "Computer Vision",
+        "credit": 3.0
+      },
+      {
+        "code": "ECE4242",
+        "title": "Computer Vision Sessional",
+        "credit": 0.75
+      },
+      {
+        "code": "ECE4243",
+        "title": "Data Mining",
+        "credit": 3.0
+      },
+      {
+        "code": "ECE4244",
+        "title": "Data Mining Sessional",
+        "credit": 0.75
+      },
+      {
+        "code": "ECE4245",
+        "title": "Machine Learning",
+        "credit": 3.0
+      },
+      {
+        "code": "ECE4246",
+        "title": "Machine Learning Sessional",
+        "credit": 0.75
+      },
+      {
+        "code": "ECE4248",
+        "title": "Computer Aided Instrumentations Sessional",
+        "credit": 0.75
+      },
+      {
+        "code": "ECE4249",
+        "title": "Computer Aided Power System Design",
+        "credit": 3.0
+      },
+      {
+        "code": "ECE4250",
+        "title": "Computer Aided Power System Design",
+        "credit": 0.75
+      },
+      {
+        "code": "ECE4251",
+        "title": "Renewable Energy",
+        "credit": 3.0
+      },
+      {
+        "code": "ECE4252",
+        "title": "Renewable Energy Sessional",
+        "credit": 0.75
+      },
+      {
+        "code": "ECE4253",
+        "title": "Microwave Engineering",
+        "credit": 3.0
+      },
+      {
+        "code": "ECE4254",
+        "title": "Microwave Engineering",
+        "credit": 0.75
+      },
+      {
+        "code": "ECE4257",
+        "title": "High Voltage Engineering",
+        "credit": 3.0
+      },
+      {
+        "code": "ECE4258",
+        "title": "High Voltage Engineering Sessional",
+        "credit": 0.75
+      },
+      {
+        "code": "ECE4260",
+        "title": "System Simulation and Modeling Sessional",
+        "credit": 0.75
+      }
+    ]
+  },
+  "grading": {
+    "scale": [
+      {
+        "letter": "A+",
+        "point": 4.0
+      },
+      {
+        "letter": "A",
+        "point": 3.75
+      },
+      {
+        "letter": "A-",
+        "point": 3.5
+      },
+      {
+        "letter": "B+",
+        "point": 3.25
+      },
+      {
+        "letter": "B",
+        "point": 3.0
+      },
+      {
+        "letter": "B-",
+        "point": 2.75
+      },
+      {
+        "letter": "C+",
+        "point": 2.5
+      },
+      {
+        "letter": "C",
+        "point": 2.25
+      },
+      {
+        "letter": "D",
+        "point": 2.0
+      },
+      {
+        "letter": "F",
+        "point": 0.0
+      }
+    ],
+    "exclude_F_from_gpa": true
+  }
+}

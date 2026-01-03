@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600">
+<defs>
+  <linearGradient id="g2" x1="0" x2="1">
+    <stop offset="0" stop-color="#0ea5e9"/><stop offset="1" stop-color="#22c55e"/>
+  </linearGradient>
+</defs>
+<rect width="900" height="600" rx="32" fill="url(#g2)"/>
+<rect x="210" y="110" width="480" height="380" rx="28" fill="rgba(255,255,255,.88)"/>
+<rect x="250" y="160" width="400" height="22" rx="11" fill="rgba(15,23,42,.35)"/>
+<rect x="250" y="210" width="360" height="18" rx="9" fill="rgba(15,23,42,.25)"/>
+<rect x="250" y="250" width="390" height="18" rx="9" fill="rgba(15,23,42,.25)"/>
+<rect x="250" y="290" width="330" height="18" rx="9" fill="rgba(15,23,42,.25)"/>
+<rect x="250" y="340" width="290" height="18" rx="9" fill="rgba(15,23,42,.25)"/>
+<rect x="250" y="380" width="370" height="18" rx="9" fill="rgba(15,23,42,.25)"/>
+<g fill="rgba(255,255,255,.8)">
+  <circle cx="170" cy="170" r="10"/><circle cx="170" cy="220" r="10"/><circle cx="170" cy="270" r="10"/>
+  <circle cx="170" cy="320" r="10"/><circle cx="170" cy="370" r="10"/><circle cx="170" cy="420" r="10"/>
+</g>
+</svg>

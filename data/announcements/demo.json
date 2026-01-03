@@ -1,0 +1,26 @@
+[
+  {
+    "id": "a1",
+    "title": "Welcome to OOPSphere (Demo)",
+    "body": "This is a demo announcement. Teacher/Admin announcements will appear in your profile inbox.",
+    "category": "general",
+    "priority": "normal",
+    "target": {
+      "type": "all",
+      "value": null
+    },
+    "createdAt": "2026-01-03T09:00:00+06:00"
+  },
+  {
+    "id": "a2",
+    "title": "Series-2 Practice Week",
+    "body": "Batch 23: Practice Series-2 CT questions Q1\u2013Q10. Use Notebook \u2192 Problem template to write your solution steps.",
+    "category": "course",
+    "priority": "important",
+    "target": {
+      "type": "batch",
+      "value": "23"
+    },
+    "createdAt": "2026-01-03T10:00:00+06:00"
+  }
+]

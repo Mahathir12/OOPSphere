@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "time": "08:00",
+      "title": "Morning review",
+      "type": "Study",
+      "note": "Read yesterday's notes for 15 minutes."
+    },
+    {
+      "time": "10:00",
+      "title": "Class / Lecture",
+      "type": "Academic",
+      "note": "Open Notebook \u2192 Lecture template and take notes."
+    },
+    {
+      "time": "14:00",
+      "title": "Practice series questions",
+      "type": "Practice",
+      "note": "Solve 5 questions from Series-2 (Circuit Theory)."
+    },
+    {
+      "time": "18:00",
+      "title": "Lab preparation",
+      "type": "Lab",
+      "note": "Use Lab Cover Generator + write Lab Draft page."
+    }
+  ]
+}

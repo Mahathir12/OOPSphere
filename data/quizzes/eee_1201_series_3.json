@@ -1,0 +1,226 @@
+{
+  "seriesId": "eee_1201_series_3",
+  "subjectCode": "EEE 1201",
+  "items": [
+    {
+      "q": "MCQ 1 (EEE 1201) \u2014 demo concept check.",
+      "choices": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "answer": 0,
+      "explain": "Demo explanation. Replace with real reasoning/solution."
+    },
+    {
+      "q": "MCQ 2 (EEE 1201) \u2014 demo concept check.",
+      "choices": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "answer": 1,
+      "explain": "Demo explanation. Replace with real reasoning/solution."
+    },
+    {
+      "q": "MCQ 3 (EEE 1201) \u2014 demo concept check.",
+      "choices": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "answer": 2,
+      "explain": "Demo explanation. Replace with real reasoning/solution."
+    },
+    {
+      "q": "MCQ 4 (EEE 1201) \u2014 demo concept check.",
+      "choices": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "answer": 1,
+      "explain": "Demo explanation. Replace with real reasoning/solution."
+    },
+    {
+      "q": "MCQ 5 (EEE 1201) \u2014 demo concept check.",
+      "choices": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "answer": 3,
+      "explain": "Demo explanation. Replace with real reasoning/solution."
+    },
+    {
+      "q": "MCQ 6 (EEE 1201) \u2014 demo concept check.",
+      "choices": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "answer": 0,
+      "explain": "Demo explanation. Replace with real reasoning/solution."
+    },
+    {
+      "q": "MCQ 7 (EEE 1201) \u2014 demo concept check.",
+      "choices": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "answer": 2,
+      "explain": "Demo explanation. Replace with real reasoning/solution."
+    },
+    {
+      "q": "MCQ 8 (EEE 1201) \u2014 demo concept check.",
+      "choices": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "answer": 1,
+      "explain": "Demo explanation. Replace with real reasoning/solution."
+    },
+    {
+      "q": "MCQ 9 (EEE 1201) \u2014 demo concept check.",
+      "choices": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "answer": 0,
+      "explain": "Demo explanation. Replace with real reasoning/solution."
+    },
+    {
+      "q": "MCQ 10 (EEE 1201) \u2014 demo concept check.",
+      "choices": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "answer": 3,
+      "explain": "Demo explanation. Replace with real reasoning/solution."
+    },
+    {
+      "q": "MCQ 11 (EEE 1201) \u2014 demo concept check.",
+      "choices": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "answer": 0,
+      "explain": "Demo explanation. Replace with real reasoning/solution."
+    },
+    {
+      "q": "MCQ 12 (EEE 1201) \u2014 demo concept check.",
+      "choices": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "answer": 0,
+      "explain": "Demo explanation. Replace with real reasoning/solution."
+    },
+    {
+      "q": "MCQ 13 (EEE 1201) \u2014 demo concept check.",
+      "choices": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "answer": 0,
+      "explain": "Demo explanation. Replace with real reasoning/solution."
+    },
+    {
+      "q": "MCQ 14 (EEE 1201) \u2014 demo concept check.",
+      "choices": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "answer": 2,
+      "explain": "Demo explanation. Replace with real reasoning/solution."
+    },
+    {
+      "q": "MCQ 15 (EEE 1201) \u2014 demo concept check.",
+      "choices": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "answer": 3,
+      "explain": "Demo explanation. Replace with real reasoning/solution."
+    },
+    {
+      "q": "MCQ 16 (EEE 1201) \u2014 demo concept check.",
+      "choices": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "answer": 1,
+      "explain": "Demo explanation. Replace with real reasoning/solution."
+    },
+    {
+      "q": "MCQ 17 (EEE 1201) \u2014 demo concept check.",
+      "choices": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "answer": 1,
+      "explain": "Demo explanation. Replace with real reasoning/solution."
+    },
+    {
+      "q": "MCQ 18 (EEE 1201) \u2014 demo concept check.",
+      "choices": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "answer": 0,
+      "explain": "Demo explanation. Replace with real reasoning/solution."
+    },
+    {
+      "q": "MCQ 19 (EEE 1201) \u2014 demo concept check.",
+      "choices": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "answer": 0,
+      "explain": "Demo explanation. Replace with real reasoning/solution."
+    },
+    {
+      "q": "MCQ 20 (EEE 1201) \u2014 demo concept check.",
+      "choices": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "answer": 0,
+      "explain": "Demo explanation. Replace with real reasoning/solution."
+    }
+  ]
+}

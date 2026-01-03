@@ -1,0 +1,86 @@
+[
+  {
+    "id": "eee_1201_series_1",
+    "title": "EEE 1201 Series 1",
+    "subjectCode": "EEE 1201",
+    "yearTerm": "1st Year Even",
+    "series": "Series 1"
+  },
+  {
+    "id": "eee_1201_series_2",
+    "title": "EEE 1201 Series 2",
+    "subjectCode": "EEE 1201",
+    "yearTerm": "1st Year Even",
+    "series": "Series 2"
+  },
+  {
+    "id": "eee_1201_series_3",
+    "title": "EEE 1201 Series 3",
+    "subjectCode": "EEE 1201",
+    "yearTerm": "1st Year Even",
+    "series": "Series 3"
+  },
+  {
+    "id": "ece_2101_series_1",
+    "title": "ECE 2101 Series 1",
+    "subjectCode": "ECE 2101",
+    "yearTerm": "2nd Year Odd",
+    "series": "Series 1"
+  },
+  {
+    "id": "ece_2101_series_2",
+    "title": "ECE 2101 Series 2",
+    "subjectCode": "ECE 2101",
+    "yearTerm": "2nd Year Odd",
+    "series": "Series 2"
+  },
+  {
+    "id": "ece_2101_series_3",
+    "title": "ECE 2101 Series 3",
+    "subjectCode": "ECE 2101",
+    "yearTerm": "2nd Year Odd",
+    "series": "Series 3"
+  },
+  {
+    "id": "ece_2103_series_1",
+    "title": "ECE 2103 Series 1",
+    "subjectCode": "ECE 2103",
+    "yearTerm": "2nd Year Odd",
+    "series": "Series 1"
+  },
+  {
+    "id": "ece_2103_series_2",
+    "title": "ECE 2103 Series 2",
+    "subjectCode": "ECE 2103",
+    "yearTerm": "2nd Year Odd",
+    "series": "Series 2"
+  },
+  {
+    "id": "ece_2103_series_3",
+    "title": "ECE 2103 Series 3",
+    "subjectCode": "ECE 2103",
+    "yearTerm": "2nd Year Odd",
+    "series": "Series 3"
+  },
+  {
+    "id": "ece_3101_series_1",
+    "title": "ECE 3101 Series 1",
+    "subjectCode": "ECE 3101",
+    "yearTerm": "3rd Year Odd",
+    "series": "Series 1"
+  },
+  {
+    "id": "ece_3101_series_2",
+    "title": "ECE 3101 Series 2",
+    "subjectCode": "ECE 3101",
+    "yearTerm": "3rd Year Odd",
+    "series": "Series 2"
+  },
+  {
+    "id": "ece_3101_series_3",
+    "title": "ECE 3101 Series 3",
+    "subjectCode": "ECE 3101",
+    "yearTerm": "3rd Year Odd",
+    "series": "Series 3"
+  }
+]

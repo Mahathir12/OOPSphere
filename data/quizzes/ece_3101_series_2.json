@@ -1,0 +1,226 @@
+{
+  "seriesId": "ece_3101_series_2",
+  "subjectCode": "ECE 3101",
+  "items": [
+    {
+      "q": "MCQ 1 (ECE 3101) \u2014 demo concept check.",
+      "choices": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "answer": 2,
+      "explain": "Demo explanation. Replace with real reasoning/solution."
+    },
+    {
+      "q": "MCQ 2 (ECE 3101) \u2014 demo concept check.",
+      "choices": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "answer": 1,
+      "explain": "Demo explanation. Replace with real reasoning/solution."
+    },
+    {
+      "q": "MCQ 3 (ECE 3101) \u2014 demo concept check.",
+      "choices": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "answer": 0,
+      "explain": "Demo explanation. Replace with real reasoning/solution."
+    },
+    {
+      "q": "MCQ 4 (ECE 3101) \u2014 demo concept check.",
+      "choices": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "answer": 1,
+      "explain": "Demo explanation. Replace with real reasoning/solution."
+    },
+    {
+      "q": "MCQ 5 (ECE 3101) \u2014 demo concept check.",
+      "choices": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "answer": 0,
+      "explain": "Demo explanation. Replace with real reasoning/solution."
+    },
+    {
+      "q": "MCQ 6 (ECE 3101) \u2014 demo concept check.",
+      "choices": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "answer": 2,
+      "explain": "Demo explanation. Replace with real reasoning/solution."
+    },
+    {
+      "q": "MCQ 7 (ECE 3101) \u2014 demo concept check.",
+      "choices": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "answer": 1,
+      "explain": "Demo explanation. Replace with real reasoning/solution."
+    },
+    {
+      "q": "MCQ 8 (ECE 3101) \u2014 demo concept check.",
+      "choices": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "answer": 0,
+      "explain": "Demo explanation. Replace with real reasoning/solution."
+    },
+    {
+      "q": "MCQ 9 (ECE 3101) \u2014 demo concept check.",
+      "choices": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "answer": 0,
+      "explain": "Demo explanation. Replace with real reasoning/solution."
+    },
+    {
+      "q": "MCQ 10 (ECE 3101) \u2014 demo concept check.",
+      "choices": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "answer": 3,
+      "explain": "Demo explanation. Replace with real reasoning/solution."
+    },
+    {
+      "q": "MCQ 11 (ECE 3101) \u2014 demo concept check.",
+      "choices": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "answer": 0,
+      "explain": "Demo explanation. Replace with real reasoning/solution."
+    },
+    {
+      "q": "MCQ 12 (ECE 3101) \u2014 demo concept check.",
+      "choices": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "answer": 1,
+      "explain": "Demo explanation. Replace with real reasoning/solution."
+    },
+    {
+      "q": "MCQ 13 (ECE 3101) \u2014 demo concept check.",
+      "choices": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "answer": 1,
+      "explain": "Demo explanation. Replace with real reasoning/solution."
+    },
+    {
+      "q": "MCQ 14 (ECE 3101) \u2014 demo concept check.",
+      "choices": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "answer": 2,
+      "explain": "Demo explanation. Replace with real reasoning/solution."
+    },
+    {
+      "q": "MCQ 15 (ECE 3101) \u2014 demo concept check.",
+      "choices": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "answer": 2,
+      "explain": "Demo explanation. Replace with real reasoning/solution."
+    },
+    {
+      "q": "MCQ 16 (ECE 3101) \u2014 demo concept check.",
+      "choices": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "answer": 0,
+      "explain": "Demo explanation. Replace with real reasoning/solution."
+    },
+    {
+      "q": "MCQ 17 (ECE 3101) \u2014 demo concept check.",
+      "choices": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "answer": 0,
+      "explain": "Demo explanation. Replace with real reasoning/solution."
+    },
+    {
+      "q": "MCQ 18 (ECE 3101) \u2014 demo concept check.",
+      "choices": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "answer": 0,
+      "explain": "Demo explanation. Replace with real reasoning/solution."
+    },
+    {
+      "q": "MCQ 19 (ECE 3101) \u2014 demo concept check.",
+      "choices": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "answer": 0,
+      "explain": "Demo explanation. Replace with real reasoning/solution."
+    },
+    {
+      "q": "MCQ 20 (ECE 3101) \u2014 demo concept check.",
+      "choices": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "answer": 0,
+      "explain": "Demo explanation. Replace with real reasoning/solution."
+    }
+  ]
+}

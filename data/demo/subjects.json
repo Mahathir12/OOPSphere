@@ -1,0 +1,162 @@
+[
+  {
+    "yearTerm": "1st Year Odd",
+    "code": "EEE 1101",
+    "name": "Basic Electrical Engineering"
+  },
+  {
+    "yearTerm": "1st Year Odd",
+    "code": "CSE 1101",
+    "name": "Intro to Programming"
+  },
+  {
+    "yearTerm": "1st Year Odd",
+    "code": "MATH 1101",
+    "name": "Calculus"
+  },
+  {
+    "yearTerm": "1st Year Odd",
+    "code": "PHY 1101",
+    "name": "Physics I"
+  },
+  {
+    "yearTerm": "1st Year Even",
+    "code": "EEE 1201",
+    "name": "Circuit Theory I"
+  },
+  {
+    "yearTerm": "1st Year Even",
+    "code": "CSE 1201",
+    "name": "Data Structures"
+  },
+  {
+    "yearTerm": "1st Year Even",
+    "code": "MATH 1201",
+    "name": "Differential Equations"
+  },
+  {
+    "yearTerm": "1st Year Even",
+    "code": "PHY 1201",
+    "name": "Physics II"
+  },
+  {
+    "yearTerm": "2nd Year Odd",
+    "code": "ECE 2101",
+    "name": "Electronics I"
+  },
+  {
+    "yearTerm": "2nd Year Odd",
+    "code": "ECE 2103",
+    "name": "Signals & Systems"
+  },
+  {
+    "yearTerm": "2nd Year Odd",
+    "code": "ECE 2105",
+    "name": "Digital Logic"
+  },
+  {
+    "yearTerm": "2nd Year Odd",
+    "code": "CSE 2101",
+    "name": "OOP in C++"
+  },
+  {
+    "yearTerm": "2nd Year Even",
+    "code": "ECE 2201",
+    "name": "Electronics II"
+  },
+  {
+    "yearTerm": "2nd Year Even",
+    "code": "ECE 2203",
+    "name": "Communication Systems"
+  },
+  {
+    "yearTerm": "2nd Year Even",
+    "code": "ECE 2205",
+    "name": "Microprocessors"
+  },
+  {
+    "yearTerm": "2nd Year Even",
+    "code": "MATH 2201",
+    "name": "Probability & Statistics"
+  },
+  {
+    "yearTerm": "3rd Year Odd",
+    "code": "ECE 3101",
+    "name": "Control Systems"
+  },
+  {
+    "yearTerm": "3rd Year Odd",
+    "code": "ECE 3103",
+    "name": "Electromagnetic Fields"
+  },
+  {
+    "yearTerm": "3rd Year Odd",
+    "code": "ECE 3105",
+    "name": "Power Systems"
+  },
+  {
+    "yearTerm": "3rd Year Odd",
+    "code": "CSE 3101",
+    "name": "Algorithms"
+  },
+  {
+    "yearTerm": "3rd Year Even",
+    "code": "ECE 3201",
+    "name": "VLSI Design"
+  },
+  {
+    "yearTerm": "3rd Year Even",
+    "code": "ECE 3203",
+    "name": "Digital Signal Processing"
+  },
+  {
+    "yearTerm": "3rd Year Even",
+    "code": "ECE 3205",
+    "name": "Computer Networks"
+  },
+  {
+    "yearTerm": "3rd Year Even",
+    "code": "ECE 3207",
+    "name": "Embedded Systems"
+  },
+  {
+    "yearTerm": "4th Year Odd",
+    "code": "ECE 4101",
+    "name": "Machine Learning for ECE"
+  },
+  {
+    "yearTerm": "4th Year Odd",
+    "code": "ECE 4103",
+    "name": "Wireless Communication"
+  },
+  {
+    "yearTerm": "4th Year Odd",
+    "code": "ECE 4105",
+    "name": "Industrial Electronics"
+  },
+  {
+    "yearTerm": "4th Year Odd",
+    "code": "ECE 4107",
+    "name": "Project/Thesis I"
+  },
+  {
+    "yearTerm": "4th Year Even",
+    "code": "ECE 4201",
+    "name": "Renewable Energy Systems"
+  },
+  {
+    "yearTerm": "4th Year Even",
+    "code": "ECE 4203",
+    "name": "IoT Systems"
+  },
+  {
+    "yearTerm": "4th Year Even",
+    "code": "ECE 4205",
+    "name": "Advanced Control"
+  },
+  {
+    "yearTerm": "4th Year Even",
+    "code": "ECE 4207",
+    "name": "Project/Thesis II"
+  }
+]

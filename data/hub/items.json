@@ -1,0 +1,26 @@
+[
+  {
+    "title": "RUET Academic Calendar (Demo)",
+    "desc": "Add the official academic calendar link here.",
+    "type": "calendar",
+    "url": "https://www.ruet.ac.bd/"
+  },
+  {
+    "title": "ECE Syllabus Archive (Demo)",
+    "desc": "Store syllabus PDFs/links for each year/term.",
+    "type": "resource",
+    "url": ""
+  },
+  {
+    "title": "Lab Manuals (Demo)",
+    "desc": "Links to lab manuals and report guidelines.",
+    "type": "pdf",
+    "url": ""
+  },
+  {
+    "title": "Contest & Internship Board (Demo)",
+    "desc": "Announcements about contests, internships, scholarship deadlines.",
+    "type": "notice",
+    "url": ""
+  }
+]

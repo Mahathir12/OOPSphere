@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2BFFB4" stop-opacity="0.55"/>
+      <stop offset="0.5" stop-color="#7AA2FF" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#FF6BD6" stop-opacity="0.45"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="white" stroke-opacity="0.08" stroke-width="1"/>
+      <circle cx="0" cy="0" r="2" fill="white" fill-opacity="0.08"/>
+      <circle cx="48" cy="0" r="2" fill="white" fill-opacity="0.06"/>
+      <circle cx="0" cy="48" r="2" fill="white" fill-opacity="0.06"/>
+    </pattern>
+    <filter id="blurGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="14" result="b"/>
+      <feColorMatrix in="b" type="matrix"
+        values="1 0 0 0 0
+                0 1 0 0 0
+                0 0 1 0 0
+                0 0 0 0.9 0"/>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="800" fill="url(#grid)"/>
+  <g filter="url(#blurGlow)">
+    <path d="M120 640 C260 520, 320 520, 450 420 C620 290, 700 340, 860 240 C980 170, 1030 160, 1120 120" fill="none" stroke="url(#g)" stroke-width="6" stroke-linecap="round" stroke-opacity="0.8"/>
+    <circle cx="450" cy="420" r="7" fill="#2BFFB4" fill-opacity="0.9"/>
+    <circle cx="860" cy="240" r="7" fill="#7AA2FF" fill-opacity="0.9"/>
+    <circle cx="1120" cy="120" r="7" fill="#FF6BD6" fill-opacity="0.9"/>
+  </g>
+</svg>
